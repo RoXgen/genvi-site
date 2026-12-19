@@ -1,0 +1,11 @@
+# GitHub Pages (Jekyll) : fichiers de travail à ne pas publier sur genvi.fr
+exclude:
+  - docs/
+  - tests/
+  - package.json
+  - package-lock.json
+  - .htmlvalidate.json
+  - node_modules/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

@@ -7,14 +7,8 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/legal.css">
 <script>document.documentElement.classList.add('js');</script>
-<style>
-.legal{padding:calc(var(--nav-h) + 48px) 0 96px}
-.legal h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,4.6vw,56px);text-transform:uppercase;line-height:1;margin-bottom:28px}
-.legal h2{font-family:var(--display);font-weight:400;font-size:20px;text-transform:uppercase;margin:32px 0 10px}
-.legal p{max-width:720px;font-size:16px}
-.legal p + p{margin-top:10px}
-</style>
 </head>
 <body>
 <header class="nav is-solid" id="nav">
@@ -26,36 +20,59 @@
 <main class="legal">
   <div class="wrap">
     <h1>Mentions légales</h1>
+    <p class="legal__version">Mise à jour le 19 décembre 2026</p>
 
-    <h2>Éditeur du site</h2>
+    <p class="legal__intro">Informations publiées en application de l'article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique et de l'article R. 123-237 du code de commerce.</p>
+
+    <h2 id="editeur">Éditeur du site</h2>
     <p>RGEN RESTAURATION, société par actions simplifiée (SAS) au capital de 5&nbsp;000&nbsp;€<br>
     Siège social : 173 rue de Courcelles, 75017 Paris<br>
     RCS Paris 106 819 014<br>
-    Téléphone : <a href="tel:+33766078763">07 66 07 87 63</a><br>
+    <!-- N° de TVA intracommunautaire : à compléter (voir docs/a-valider.md) -->
+    Téléphone : <a href="tel:+33766078763">07&nbsp;66&nbsp;07&nbsp;87&nbsp;63</a><br>
     Contact : <a href="mailto:contact@genvi.fr">contact@genvi.fr</a></p>
     <p>Établissement : GENVI, 150 avenue Gratien Saumade, ZAC du Collège, 34690 Fabrègues</p>
 
-    <h2>Directeur de la publication</h2>
+    <h2 id="location-gerance">Location-gérance</h2>
+    <p>Le fonds de commerce de restauration exploité sous l'enseigne GENVI, 150 avenue Gratien Saumade, ZAC du Collège, 34690 Fabrègues, est exploité par RGEN RESTAURATION en qualité de locataire-gérant.</p>
+
+    <h2 id="directeur-publication">Directeur de la publication</h2>
     <p>Le représentant légal de RGEN RESTAURATION.</p>
 
-    <h2>Hébergement</h2>
+    <h2 id="hebergement">Hébergement</h2>
     <p>GitHub, Inc. (service GitHub Pages)<br>
     88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>
-    <a href="https://github.com" rel="noopener">github.com</a></p>
+    <!-- Téléphone de l'hébergeur : à compléter (voir docs/a-valider.md) -->
+    <a href="https://github.com" rel="noopener">github.com</a> · contact : <a href="https://support.github.com" rel="noopener">support.github.com</a></p>
 
-    <h2>Propriété intellectuelle</h2>
+    <h2 id="services-lies">Commande en ligne et fidélité</h2>
+    <p>La commande à l'avance en ligne (<a href="https://restogen.fr/commander?code=GENVI" rel="noopener">restogen.fr</a>) et le programme de fidélité (<a href="https://fidelite.genvi.fr" rel="noopener">fidelite.genvi.fr</a>) fonctionnent avec le logiciel RestoGen. Ce sont des services distincts de ce site : chacun a ses propres mentions légales, conditions et politique de confidentialité, à consulter sur ses pages. Les commandes passées sur Uber Eats relèvent des conditions d'Uber Eats.</p>
+
+    <!-- Médiateur de la consommation : ajouter ici le nom, l'adresse et le site du médiateur dès sa désignation (voir docs/a-valider.md). -->
+
+    <h2 id="conditions">Conditions d'utilisation</h2>
+    <p>L'utilisation de ce site est régie par les <a href="conditions-generales.html">conditions générales d'utilisation</a>.</p>
+
+    <h2 id="propriete-intellectuelle">Propriété intellectuelle</h2>
     <p>La marque GENVI, le logo, les textes, les visuels et l'ensemble des contenus de ce site sont la propriété de RGEN RESTAURATION ou de leurs auteurs respectifs. Toute reproduction, même partielle, est interdite sans autorisation écrite préalable.</p>
+    <p>Les noms et marques de tiers cités sur ce site (produits, boissons, plateformes et réseaux sociaux) appartiennent à leurs titulaires respectifs et ne sont cités que pour désigner leurs produits ou services.</p>
 
-    <h2>Visuels</h2>
+    <h2 id="visuels">Visuels</h2>
     <p>Les photos et visuels présentés sur ce site sont non contractuels. Certains visuels sont générés ou retouchés par intelligence artificielle.</p>
 
-    <h2>Données personnelles</h2>
+    <h2 id="donnees-personnelles">Données personnelles</h2>
     <p>Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle par formulaire. Comme tout hébergeur, GitHub conserve des journaux techniques (dont l'adresse IP des visiteurs) pour la sécurité du service. Les messages envoyés à contact@genvi.fr servent uniquement à répondre à votre demande.</p>
     <p>Le programme de fidélité GENVI est accessible sur fidelite.genvi.fr (logiciel RestoGen) : voir sa <a href="https://fidelite.genvi.fr/confidentialite" rel="noopener">politique de confidentialité</a>.</p>
   </div>
 </main>
 <footer class="foot">
   <div class="wrap foot__in">
+    <nav class="foot__links" aria-label="Informations légales">
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="conditions-generales.html">Conditions générales</a>
+      <a href="mentions-legales.html#donnees-personnelles">Confidentialité</a>
+      <a href="mailto:contact@genvi.fr">contact@genvi.fr</a>
+    </nav>
     <div class="foot__legal"><p>© 2026 GENVI · RGEN RESTAURATION</p></div>
   </div>
 </footer>
