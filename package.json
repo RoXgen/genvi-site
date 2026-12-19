@@ -1,0 +1,12 @@
+{
+  "name": "genvi-site",
+  "private": true,
+  "description": "Site vitrine GENVI (genvi.fr) : outils de vérification uniquement, rien n'est publié depuis ce fichier.",
+  "scripts": {
+    "lint": "html-validate index.html mentions-legales.html conditions-generales.html conditions-de-vente.html ecran/index.html",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "html-validate": "^9.0.0"
+  }
+}
