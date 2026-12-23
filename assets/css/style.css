@@ -394,3 +394,13 @@ html:not(.js) .rv{opacity:1;transform:none}
   .infos__photo img{clip-path:none}
   .crousty__stamp{transform:rotate(12deg) scale(1)}
 }
+
+/* Message temporaire (fermeture exceptionnelle) — affiché par assets/js/annonce.js */
+.notice{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:150;width:min(640px,calc(100% - 24px));display:flex;align-items:flex-start;gap:12px;padding:14px 14px 14px 18px;border-radius:18px;background:var(--green);color:var(--cream);border:2px solid var(--orange);box-shadow:0 14px 40px rgba(0,0,0,.3);font-size:15px;line-height:1.45}
+.notice[hidden]{display:none}
+.notice__txt{margin:0;flex:1}
+.notice__txt strong{color:var(--mint)}
+.notice__close{flex:none;background:none;border:0;color:var(--cream);font-size:26px;line-height:1;cursor:pointer;padding:0 4px}
+.notice__close:focus-visible{outline:2px solid var(--mint);outline-offset:2px;border-radius:6px}
+.notice.is-flash{animation:noticeFlash .8s ease 2}
+@keyframes noticeFlash{50%{box-shadow:0 0 0 5px var(--orange),0 14px 40px rgba(0,0,0,.3)}}
